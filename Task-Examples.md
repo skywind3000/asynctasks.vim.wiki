@@ -29,3 +29,20 @@ errorformat=%f:%l:%m
 ```
 
 This can be defined as a global task, and use a `.ignore` in each project to indicate what to search and what to skip.
+
+## Generate Ctags Database
+
+```ini
+[gen-tags]
+command=ctags -R -f tags .
+cwd=$(VIM_ROOT)
+errorformat=
+```
+
+Don't forget set:
+
+```VimL
+:set tags+=./tags;
+```
+
+It will allow vim search tags files in all parent directories of current buffer.
