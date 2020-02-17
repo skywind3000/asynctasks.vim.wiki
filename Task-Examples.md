@@ -12,8 +12,7 @@ cwd=<root>
 errorformat=%f:%m:%l
 
 [project-run]
-command/win32=build\$(VIM_PRONAME)
-command/linux=build/$(VIM_PRONAME)
+command="build/$(VIM_PRONAME)"
 cwd=<root>
 output=terminal
 ```
