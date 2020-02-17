@@ -27,3 +27,5 @@ command=rg -n --no-heading --color never "$(?keyword)" "<root>" -tcpp -tc -tpy -
 cwd=$(VIM_ROOT)
 errorformat=%f:%l:%m
 ```
+
+This can be defined as a global task, and use a `.ignore` in each project to indicate what to search and what to skip.
