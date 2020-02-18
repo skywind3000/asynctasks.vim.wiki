@@ -28,7 +28,7 @@ cwd=$(VIM_ROOT)
 errorformat=%f:%l:%m
 ```
 
-This task will search current word under cursor directly without asking any input:
+If you want to search current word under cursor, you can use `<c-r><c-w>` to pick up current word, or define another task to search word under cursor directly:
 
 ```ini
 [grep-cword]
