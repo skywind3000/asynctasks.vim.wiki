@@ -2,7 +2,7 @@
 
 This is my own version of global `file-run` task:
 
-```
+```ini
 [file-run]
 command="$(VIM_FILEPATH)"
 command:c,cpp="$(VIM_PATHNOEXT)"
