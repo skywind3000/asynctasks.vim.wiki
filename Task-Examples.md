@@ -127,7 +127,7 @@ output=terminal
 cwd=$(VIM_FILEDIR)
 ```
 
-You can still use the macros starting with `VIM_`, in addition, there are some special macro variables for wsl:
+Macros starting with `VIM_` can still be used, in addition, there are some special macros for wsl:
 
 ```bash
 $(WSL_FILEPATH)    # (WSL) File name of current buffer with full path
