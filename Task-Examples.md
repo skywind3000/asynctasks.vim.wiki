@@ -23,7 +23,7 @@ Project wide grep, will ask you input a keyword to search:
 
 ```ini
 [grep-word]
-command=rg -n --no-heading --color never "$(?keyword)" "<root>" -tcpp -tc -tpy -tvim -tgo -tasm
+command=rg -n --no-heading --color never "$(?keyword)" "<root>" -tc -tcpp -tpy -tvim -tgo
 cwd=$(VIM_ROOT)
 errorformat=%f:%l:%m
 ```
@@ -32,7 +32,7 @@ This task will search word under cursor directly without asking any input:
 
 ```ini
 [grep-cword]
-command=rg -n --no-heading --color never "$(VIM_CWORD)" "<root>" -tcpp -tc -tpy -tvim -tgo -tasm
+command=rg -n --no-heading --color never "$(VIM_CWORD)" "<root>" -tc -tcpp -tpy -tvim -tgo 
 cwd=$(VIM_ROOT)
 errorformat=%f:%l:%m
 ```
