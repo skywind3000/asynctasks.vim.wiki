@@ -111,3 +111,43 @@ And command `:AsyncTask test-var-replace` will output:
 Somebody
 ```
 
+## WSL Example
+
+If you are working in Windows GVim like me, you may want to edit with GVim.exe but compile and run your file in WSL. `asynctasks.vim` enables you to achieve this by simply including a `program=wsl` in your task configuration:
+
+```ini
+[wsl-file-build]
+command=gcc -O2 -Wall "$(WSL_FILEPATH)" -o "$(WSL_PATHNOEXT)" -lm -lpthread
+program=wsl
+
+[wsl-file-run]
+command="$(WSL_PATHNOEXT)"
+program=wsl
+output=terminal
+cwd=$(VIM_FILEDIR)
+```
+
+And there are some special macro variables for wsl, they are:
+
+```bash
+$(WSL_FILEPATH)    # (WSL) File name of current buffer with full path
+$(WSL_FILENAME)    # (WSL) File name of current buffer without path
+$(WSL_FILEDIR)     # (WSL) Full path of current buffer without the file name
+$(WSL_FILENOEXT)   # (WSL) File name of current buffer without path and extension
+$(WSL_PATHNOEXT)   # (WSL) Current file name with full path but without extension
+$(WSL_RELDIR)      # (WSL) File path relativize to current directory
+$(WSL_RELNAME)     # (WSL) File name relativize to current directory
+$(WSL_ROOT)        # (WSL) Project root directory
+$(WSL_CWD)         # (WSL) Current directory
+$(WSL_CFILE)       # (WSL) Cursor line number in current buffer
+```
+
+for example, current `$(VIM_FILEPATH)` is:
+
+    D:\Source\Project1\src\hello.c
+
+It will be converted in `$(WSL_FILEPATH)` as:
+
+    /mnt/d/Source/Project1/src/hello.c
+
+You can use `:AsyncTaskMacro!` to check them out in Windows.
