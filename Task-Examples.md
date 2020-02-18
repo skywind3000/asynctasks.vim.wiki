@@ -1,4 +1,4 @@
-## Universal File-Run
+## Universal File-Run Example
 
 This is my own version of global `file-run` task:
 
