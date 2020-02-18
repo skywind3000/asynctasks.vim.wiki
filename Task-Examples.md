@@ -151,3 +151,28 @@ It will be converted in `$(WSL_FILEPATH)` as:
     /mnt/d/Source/Project1/src/hello.c
 
 You can use `:AsyncTaskMacro!` to check them out in Windows. 
+
+## Range Example
+
+try this:
+
+```ini
+[cat-me]
+command=cat
+```
+
+use it as:
+
+```VimL
+:%AsyncTask cat-me
+```
+
+The whole buffer will be sen5 to `cat` command from `stdin`. You can specify a line range like:
+
+```
+:10,20AsyncTask cat-me
+```
+
+The content between line 10 to 20 will be sent to `cat` from its `stdin`. Visual selection also works.
+
+Beware: this feature is only available when `output=quickfix`
