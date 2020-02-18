@@ -139,7 +139,6 @@ $(WSL_RELDIR)      # (WSL) File path relativize to current directory
 $(WSL_RELNAME)     # (WSL) File name relativize to current directory
 $(WSL_ROOT)        # (WSL) Project root directory
 $(WSL_CWD)         # (WSL) Current directory
-$(WSL_CFILE)       # (WSL) Cursor line number in current buffer
 ```
 
 for example, current `$(VIM_FILEPATH)` is:
