@@ -127,7 +127,7 @@ output=terminal
 cwd=$(VIM_FILEDIR)
 ```
 
-And there are some special macro variables for wsl, they are:
+You can still use the macros starting with `VIM_`, in addition, there are some special macro variables for wsl:
 
 ```bash
 $(WSL_FILEPATH)    # (WSL) File name of current buffer with full path
@@ -139,6 +139,7 @@ $(WSL_RELDIR)      # (WSL) File path relativize to current directory
 $(WSL_RELNAME)     # (WSL) File name relativize to current directory
 $(WSL_ROOT)        # (WSL) Project root directory
 $(WSL_CWD)         # (WSL) Current directory
+$(WSL_CFILE)       # (WSL) Current filename under cursor
 ```
 
 for example, current `$(VIM_FILEPATH)` is:
@@ -149,4 +150,4 @@ It will be converted in `$(WSL_FILEPATH)` as:
 
     /mnt/d/Source/Project1/src/hello.c
 
-You can use `:AsyncTaskMacro!` to check them out in Windows.
+You can use `:AsyncTaskMacro!` to check them out in Windows. 
