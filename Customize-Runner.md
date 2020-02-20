@@ -4,7 +4,7 @@ As a fully customizable plugin, this plugin allows you specify how to run your t
 ```VimL
 function! s:my_runner(command)
     echo "run: " . a:command
-endfunc
+endfunction
 
 let g:asyncrun_runner = get(g:, 'asyncrun_runner', {})
 let g:asyncrun_runner.test = { cmd -> s:my_runner(cmd) }
