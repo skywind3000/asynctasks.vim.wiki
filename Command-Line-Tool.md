@@ -102,3 +102,16 @@ cfg_name=.git/tasks.ini
 # add a new filetype
 actionscript=*.as,*.as3
 ```
+
+## Shell and Vim Specific Task
+
+Use slash in the section name:
+
+```ini
+[task1/vim]
+command=echo for vim only
+
+[task2/shell]
+command=echo for shell only
+```
+
