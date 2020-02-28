@@ -1,4 +1,4 @@
-This plugin provides you an `asyncrun.py` script (in the `bin` folder) when you want to run tasks right in your shell
+This plugin provides you an `asyncrun.py` script (in the `bin` folder) when you want to run tasks right in your shell.
 
 ## Setup
 
