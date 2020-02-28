@@ -119,7 +119,7 @@ system=macos
 extra_config=~/.vim/tasks,~/.local/etc/tasks
 cfg_name=.git/tasks.ini
 
-# add a new filetype
 [filetype]
+# add a new filetype
 actionscript=*.as,*.as3
 ```
