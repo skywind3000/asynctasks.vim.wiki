@@ -40,6 +40,6 @@ $ asynctask -profile=release project-build  # build with "release" profile
 
 Interactive mode with `fzf`:
 
-![](/images/commandline.gif)
+![](https://raw.githubusercontent.com/skywind3000/asynctasks.vim/master/images/commandline.gif)
 
 **Bonus**: use `-i` and `-f` with `asynctask` can allow interactive mode and you can select task with fzf.
