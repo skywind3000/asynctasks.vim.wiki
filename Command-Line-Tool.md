@@ -1,41 +1,51 @@
-This plugin provides you an `asyncrun.py` script (in the `bin` folder) when you want to run tasks right in your shell:
+This plugin provides you an `asyncrun.py` script (in the `bin` folder) when you want to run tasks right in your shell
+
+## Setup
 
 To use it, copy the files from `bin` to `/usr/local/bin` or `~/bin`, or simpily add `bin` folder to your `$PATH` in `bashrc`.
+
+## Usage
 
 Then, in any child directories of your project, just type:
 
 ```bash
-asynctask project-build
+$ asynctask project-build
 ```
 
 You don't have to jump back to your project root manually, because `profile-build` has a `cwd=<root>`. 
 
-Example: if you have a `project-search` task in your `.tasks` file:
+## Command
 
-```ini
-[project-search]
-command=rg -n --no-heading "$(?keyword)" "<root>" -tc -tcpp -tpy -tvim 
-cwd=<root>
-errorformat=%f:%l:%m
+```
+$ asynctask <taskname> [path]
 ```
 
-It will ask you input a `keyword` and then perform a project-wide search for you:
+Run the given task with the `path`, the path can be either a file name or a directory. It is used to extract macros like `$(VIM_FILENAME)` or `$(VIM_ROOT)`, if `path` is omitted, current working directory will be used:
 
 ```bash
-~/github/project1/src/core$ asynctask project-search  # press <ENTER>
-Input argument (keyword): printf  # press <ENTER>
-/home/skywind/github/project1/test/hello.cpp:5:  printf("Hello, World !!\n");
-/home/skywind/github/project1/test/demo.cpp:7:  printf("Hello, Demo !!\n");
+$ asynctask project-build .
+$ asynctask project-build
 ```
 
-Again, you don't have to go back to the project top directory, the task will run project-wide.
+The two commands works exactly the same way.
 
 More examples:
 
 ```bash
-$ asynctask file-build hello.c              # provide a file name and run task
-$ asynctask project-build ../project2       # provide a directory and run task
-$ asynctask -profile=release project-build  # build with "release" profile
+# run with a file name, for tasks containing $(VIM_FILENAME), $(VIM_FILEPATH) ...
+$ asynctask file-build hello.c
+
+# run with a path, when the path is omitted, current cwd is used.
+$ asynctask project-build ../project2
+
+# build with "release" profile
+$ asynctask -profile=release project-build
+
+# run with interactive mode
+$ asynctask -i
+
+# use fzf to select tasks
+$ asynctask -f
 ```
 
 Interactive mode with `fzf`:
