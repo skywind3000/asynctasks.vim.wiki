@@ -65,8 +65,11 @@ The config file locates in `~/.config/asynctask/asynctask.ini`:
 
 ```ini
 [default]
-extra_config=~/.local/etc/tasks.ini,~/.vim/vim/my_tasks.ini
+# comma separated list for additional global configs
+extra_config=~/.vim/tasks.ini
 root_marker=.git,.svn,.root,.project,.hg
 cfg_name=.tasks
 system=win32
 ```
+
+You don't have to create this file, if you don't want to change the above default value.
