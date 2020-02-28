@@ -64,7 +64,7 @@ alias `asynctask -f` to `task` and use fzf for interactive mode:
 
 ## Configurate
 
-The config file locates in `~/.config/asynctask/asynctask.ini`:
+The config file locates in `~/.config/asynctask/asynctask.ini`, you don't have to create this file if you don't want to change the default values below:
 
 ```ini
 [default]
@@ -109,4 +109,14 @@ yaml=*.yaml,*.yml
 zsh=*.zsh
 ```
 
-You don't have to create this file, if you don't want to change the above default value.
+This config is useful when you need change one or more options:
+
+```ini
+[default]
+system=macos
+extra_config=~/.vim/tasks,~/.local/etc/tasks
+cfg_name=.git/tasks.ini
+
+[filetype]
+actionscript=*.as,*.as3
+```
