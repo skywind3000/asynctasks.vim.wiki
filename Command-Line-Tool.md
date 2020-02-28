@@ -27,7 +27,13 @@ $ asynctask project-build .
 $ asynctask project-build
 ```
 
-The two commands works exactly the same way.
+The two commands works exactly the same way. The two below are also equivalent:
+
+```bash
+$ asynctask project-build ../project2
+$ cd ../project2 && asynctask project-build && cd -
+```
+
 
 More examples:
 
