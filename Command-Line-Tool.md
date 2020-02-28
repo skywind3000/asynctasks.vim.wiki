@@ -54,8 +54,19 @@ $ asynctask -i
 $ asynctask -f
 ```
 
-Interactive mode with `fzf`:
+alias `asynctask -f` to `task` and use fzf for interactive mode:
 
 ![](https://raw.githubusercontent.com/skywind3000/asynctasks.vim/master/images/commandline.gif)
 
-**Bonus**: use `-i` and `-f` with `asynctask` can allow interactive mode and you can select task with fzf.
+
+## Configurate
+
+The config file locates in `~/.config/asynctask/asynctask.ini`:
+
+```ini
+[default]
+extra_config=~/.local/etc/tasks.ini,~/.vim/vim/my_tasks.ini
+root_marker=.git,.svn,.root,.project,.hg
+cfg_name=.tasks
+system=win32
+```
