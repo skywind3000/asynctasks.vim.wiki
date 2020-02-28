@@ -64,7 +64,7 @@ alias `asynctask -f` to `task` and use fzf for interactive mode:
 
 ## Configurate
 
-The config file locates in `~/.config/asynctask/asynctask.ini`, you don't have to create this file if you don't want to change the default values below:
+The config file locates in `~/.config/asynctask/asynctask.ini`, no need to create this file if you don't want to change the default values below:
 
 ```ini
 [default]
@@ -74,6 +74,8 @@ root_marker=.git,.svn,.root,.project,.hg
 cfg_name=.tasks
 system=win32
 
+# file type detection, to match commands with filetypes and fill $(VIM_FILETYPE) field.
+# in asynctasks.vim, vim did this for you, but in command line, we will detect ourself.
 [filetype]
 asm=*.asm,*.s,*.S
 bash=*.bash
