@@ -41,6 +41,9 @@ More examples:
 # run with a file name, for tasks containing $(VIM_FILENAME), $(VIM_FILEPATH) ...
 $ asynctask file-build hello.c
 
+# execute the file
+$ asynctask file-run hello.c
+
 # run with a path, when the path is omitted, current cwd is used.
 $ asynctask project-build ../project2
 
