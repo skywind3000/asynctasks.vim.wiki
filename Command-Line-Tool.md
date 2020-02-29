@@ -95,7 +95,7 @@ This config is useful when you need change one or more options:
 ```ini
 [default]
 system=macos
-extra_config=~/.vim/tasks,~/.local/etc/tasks
+global_config=~/.vim/tasks,~/.local/etc/tasks
 cfg_name=.git/tasks.ini
 
 [filetype]
