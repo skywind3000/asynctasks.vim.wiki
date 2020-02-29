@@ -9,6 +9,8 @@ Have difficult to remember long commands ? tired to type repetitive commands ??
 
 ## Useful Tasks
 
+Save to following content in `~/.config/asynctask/tasks.ini`:
+
 ```ini
 [git-push-master]
 command=git push origin master
