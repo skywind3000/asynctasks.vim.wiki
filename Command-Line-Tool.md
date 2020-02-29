@@ -107,7 +107,7 @@ actionscript=*.as,*.as3
 
 Tasks can be for vim only or shell only, you can setup `asynctasks.vim` and `asynctask.py` to include different global task configurations, for example: `~/.config/asynctask/tasks.ini` is loaded by default in `asynctask.py` but not in the `asynctasks.vim`.
 
-## Command Line Snippets
+## Bash Snippet Manager
 
 Have difficult to remember long commands ? tired to type repetitive commands ??
 
@@ -115,4 +115,4 @@ Have difficult to remember long commands ? tired to type repetitive commands ??
 
 ![](https://raw.githubusercontent.com/skywind3000/asynctasks.vim/master/images/snippets.gif)
 
-See the [sample task ini](https://github.com/skywind3000/asynctasks.vim/wiki/Bash-Snippets-Manager)
+See the [sample task ini](https://github.com/skywind3000/asynctasks.vim/wiki/Bash-Snippet-Manager)
