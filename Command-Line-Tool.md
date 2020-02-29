@@ -105,15 +105,7 @@ actionscript=*.as,*.as3
 
 ## Shell and Vim Specific Task
 
-Use slash in the section name:
-
-```ini
-[task1/vim]
-command=echo for vim only
-
-[task2/shell]
-command=echo for shell only
-```
+Tasks can be for vim only or shell only, you can setup `asynctasks.vim` and `asynctask.py` to include different global task configurations, for example: `~/.config/asynctask/tasks.ini` is loaded by default in `asynctask.py` but not in the `asynctasks.vim`.
 
 ## Command Line Snippets
 
