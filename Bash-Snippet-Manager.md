@@ -7,7 +7,7 @@ Have difficult to remember long commands ? tired to type repetitive commands ??
 ![](https://raw.githubusercontent.com/skywind3000/asynctasks.vim/master/images/snippets.gif)
 
 
-## Useful Snippets
+## Useful Tasks
 
 ```ini
 [git-push-master]
