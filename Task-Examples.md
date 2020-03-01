@@ -163,7 +163,7 @@ program=msys
 
 [mingw32-file-build]
 command=gcc -O2 -Wall "$(MSYS_FILEPATH)" -o "$(MSYS_PATHNOEXT)" -lm -lpthread
-program=msys
+program=mingw32
 ```
 
 The only thing required it to tell asyncrun where your msys/git-bash is:
@@ -202,3 +202,31 @@ The whole buffer will be sen5 to `cat` command from `stdin`. You can specify a l
 The content between line 10 to 20 will be sent to `cat` from its `stdin`. Visual selection also works.
 
 Beware: this feature is only available when `output=quickfix`
+
+## Silence and Notify
+
+If there is a `silent=1` in your task, quickfix window will not open automatically no matter `g:asyncrun_open` is set or not:
+
+```ini
+[.silent-test]
+command=echo silent
+silent=1
+notify=echo
+```
+
+Another option `notify` can be one of:
+
+- `echo`: echo a status in the cmdline when task finished.
+- `bell`: ring a bell when task finished.
+- `sound:xxx.wav`: play a sound when task finished.
+
+For vim built with `+sound` feature, you can define a `sound:xxx` like:
+
+```ini
+# play sound when finished
+notify=sound:~/documents/finish.wav
+
+# play success.wav if return code is zero, otherwise play failure.wav
+notify=sound:~/documents/success.wav,~/documents/failure.wav
+```
+
