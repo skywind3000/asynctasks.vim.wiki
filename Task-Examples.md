@@ -82,13 +82,13 @@ command:ps1=powershell -file "$(VIM_FILENAME)"
 command:scala=scala "$(VIM_FILENAME)"
 command:haskell=ghci "$(VIM_FILENAME)"
 command:applescript=osascript "$(VIM_FILENAME)"
-command:vim=echo cannot run $(VIM_FILEPATH)
+command:vim=:source %
 output=terminal
 cwd=$(VIM_FILEDIR)
 save=2
 ```
 
-Feel free to take and modify.
+Be aware, commands starting with a colon (`command:vim=:source %`) will be executed as vimscript.
 
 ## Internal Variable Example
 
@@ -151,6 +151,32 @@ It will be converted in `$(WSL_FILEPATH)` as:
     /mnt/d/Source/Project1/src/hello.c
 
 You can use `:AsyncTaskMacro!` to check them out in Windows. 
+
+## MSYS and Cygwin
+
+When `program` is one of `msys`, `mingw32` and `mingw64`, the task will use msys.
+
+```ini
+[msys-file-build]
+command=gcc -O2 -Wall "$(MSYS_FILEPATH)" -o "$(MSYS_PATHNOEXT)" -lm -lpthread
+program=msys
+
+[mingw32-file-build]
+command=gcc -O2 -Wall "$(MSYS_FILEPATH)" -o "$(MSYS_PATHNOEXT)" -lm -lpthread
+program=msys
+```
+
+The only thing required it to tell asyncrun where your msys/git-bash is:
+
+```VimL
+# use a standalone MSYS2
+let g:asyncrun_msys = 'D:\MSYS32'
+
+# or use git-bash
+let g:asyncrun_msys = 'C:\Program Files\Git'
+```
+
+When `program` is `cygwin`, it will locate cygwin folder in `g:asyncrun_cygwin`, and tasks for cygwin can use macros starting with `CYGWIN_`, eg. `$(CYGWIN_FILENAME)`.
 
 ## Range Example
 
