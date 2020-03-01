@@ -1,6 +1,6 @@
 ## How to enable lazy loading ?
 
-Assume you are using `vim-plug`:
+Assuming that you are using `vim-plug`:
 
 ```VimL
 Plug 'skywind3000/asyncrun.vim' {'on': ['AsyncRun', 'AsyncStop'] }
