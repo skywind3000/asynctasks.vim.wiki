@@ -63,6 +63,8 @@ let g:Lf_Extensions.task = {
 
 ## Fzf
 
+![](https://user-images.githubusercontent.com/3035071/75658921-17afa380-5ca4-11ea-86eb-b4703c262b1b.png)
+
 Usage:
 
 ```VimL
