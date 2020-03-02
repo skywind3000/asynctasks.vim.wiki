@@ -19,7 +19,7 @@ function! s:lf_task_source(...)
 		let source += [name . '  ' . row[1] . '  : ' . row[2]]
 	endfor
 	return source
-endfunc
+endfunction
 
 
 function! s:lf_task_accept(line, arg)
@@ -32,7 +32,7 @@ function! s:lf_task_accept(line, arg)
 	if name != ''
 		exec "AsyncTask " . name
 	endif
-endfunc
+endfunction
 
 function! s:lf_task_digest(line, mode)
 	let pos = stridx(a:line, '<')
@@ -41,12 +41,12 @@ function! s:lf_task_digest(line, mode)
 	endif
 	let name = strpart(a:line, 0, pos)
 	return [name, 0]
-endfunc
+endfunction
 
 function! s:lf_win_init(...)
 	setlocal nonumber
 	setlocal nowrap
-endfunc
+endfunction
 
 
 let g:Lf_Extensions = get(g:, 'Lf_Extensions', {})
@@ -83,7 +83,7 @@ function! s:fzf_sink(what)
 			exec "AsyncTask ". fnameescape(name)
 		endif
 	endif
-endfunc
+endfunction
 
 function! s:fzf_task()
 	let rows = asynctasks#source(&columns * 48 / 100)
@@ -100,7 +100,7 @@ function! s:fzf_task()
 		endfor
 	endif
 	call fzf#run(opts)
-endfunc
+endfunction
 
 command! -nargs=0 AsyncTaskFzf call s:fzf_task()
 ```
