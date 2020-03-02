@@ -98,3 +98,19 @@ endfunc
 
 command! -nargs=0 AsyncTaskFzf call s:fzf_task()
 ```
+
+## CocList
+
+![](https://user-images.githubusercontent.com/3035071/75660945-66ab0800-5ca7-11ea-837a-ff2def198890.png)
+
+Usage:
+
+```VimL
+:CocList tasks
+```
+
+Install:
+
+```VimL
+:CocInstall coc-tasks 
+```
