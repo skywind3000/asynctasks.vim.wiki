@@ -86,7 +86,13 @@ function! s:fzf_sink(what)
 endfunc
 
 function! s:fzf_task()
-	let opts = { 'source': s:lf_task_source(), 'sink': function('s:fzf_sink'),
+	let rows = asynctasks#source(&columns * 48 / 100)
+	let source = []
+	for row in rows
+		let name = row[0]
+		let source += [name . '  ' . row[1] . '  : ' . row[2]]
+	endfor
+	let opts = { 'source': source, 'sink': function('s:fzf_sink'),
 				\ 'options': '+m --nth 1 --inline-info --tac' }
 	if exists('g:fzf_layout')
 		for key in keys(g:fzf_layout)
