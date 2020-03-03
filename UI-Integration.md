@@ -5,7 +5,7 @@
 Usage: 
 
 ```VimL
-:Leaderf task
+:Leaderf --nowrap task
 ```
 
 vimrc:
