@@ -59,7 +59,7 @@ $ asynctask -f
 
 alias `asynctask -f` to `task` and use fzf for interactive mode:
 
-![](http://images.skywind.me/p/asynctasks/commandline.gif)
+![](https://skywind3000.github.io/images/p/asynctasks/commandline.gif)
 
 
 ## Configurate
@@ -113,6 +113,6 @@ Have difficult to remember long commands ? tired to type repetitive commands ??
 
 `asynctask.py` would also be useful when you need a bash snippets manager:
 
-![](http://images.skywind.me/p/asynctasks/snippets.gif)
+![](https://skywind3000.github.io/images/p/asynctasks/snippets.gif)
 
 See the [sample task ini](https://github.com/skywind3000/asynctasks.vim/wiki/Bash-Snippet-Manager).
