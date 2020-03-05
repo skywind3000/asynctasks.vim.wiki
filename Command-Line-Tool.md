@@ -113,6 +113,6 @@ Have difficult to remember long commands ? tired to type repetitive commands ??
 
 `asynctask.py` would also be useful when you need a bash snippets manager:
 
-![](https://raw.githubusercontent.com/skywind3000/asynctasks.vim/master/images/snippets.gif)
+![](https://github.com/skywind3000/images/tree/master/p/asynctasks/snippets.gif)
 
 See the [sample task ini](https://github.com/skywind3000/asynctasks.vim/wiki/Bash-Snippet-Manager).
