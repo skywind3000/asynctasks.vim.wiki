@@ -4,7 +4,7 @@ Have difficult to remember long commands ? tired to type repetitive commands ??
 
 `asynctask.py` would also be useful when you need a bash snippets manager:
 
-![](https://raw.githubusercontent.com/skywind3000/asynctasks.vim/master/images/snippets.gif)
+![](http://images.skywind.me/p/asynctasks/snippets.gif)
 
 
 ## Useful Tasks
