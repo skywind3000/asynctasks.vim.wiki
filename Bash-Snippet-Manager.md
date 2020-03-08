@@ -1,6 +1,6 @@
 ## Bash Snippet Manager
 
-Have difficulty in remembering long commands ? tired to type repetitive commands ??
+Have difficulty in remembering long commands ? frustrated in repetitive commands ??
 
 `asynctask.py` would also be useful when you need a bash snippets manager:
 
