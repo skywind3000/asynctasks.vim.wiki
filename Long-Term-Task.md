@@ -61,7 +61,7 @@ After `:AsyncTask xxx`, a new terminal tab is created but not actived, you are s
 
 ## Conclusion
 
-The final version:
+The final version for long term tasks:
 
 ```ini
 [task1]
