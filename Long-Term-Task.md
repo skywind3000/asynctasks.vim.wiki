@@ -1,12 +1,11 @@
 When there are tasks running for hours, here are some tips for you.
 
-## Use Notification
+## Enable Notification
 
 ```ini
 [.test-help]
 ...
 notify=echo
-...
 ```
 
 And you will receive a notification in your command line when the job finished:
@@ -15,3 +14,12 @@ And you will receive a notification in your command line when the job finished:
 
 ## Silent Quickfix
 
+You can prevent quickfix open by:
+
+```ini
+[xxx]
+...
+silent=1
+```
+
+If there is a silent=1 in your task, quickfix window will not open automatically no matter g:asyncrun_open is set or not.
