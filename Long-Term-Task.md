@@ -28,6 +28,8 @@ If there is a silent=1 in your task, quickfix window will not open automatically
 
 Running your task in a new tab terminal can prevent interfering your current window layout:
 
+![](https://skywind3000.github.io/images/p/asynctasks/demo-3.png)
+
 Enable tab based terminal globally
 
 ```VimL
