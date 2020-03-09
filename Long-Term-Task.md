@@ -23,3 +23,22 @@ silent=1
 ```
 
 If there is a silent=1 in your task, quickfix window will not open automatically no matter g:asyncrun_open is set or not.
+
+## Run Task in A New Tab
+
+Running your task in a new tab terminal can prevent interfering your current window layout:
+
+Enable tab based terminal globally
+
+```VimL
+let g:asynctasks_term_pos = 'tab'
+```
+
+Or enable tab terminal only for special task in the task options:
+
+```ini
+[xxx]
+...
+pos=tab
+```
+
