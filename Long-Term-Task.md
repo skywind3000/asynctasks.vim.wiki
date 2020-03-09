@@ -30,4 +30,4 @@ notify=echo
 - `output=terminal`: use internal terminal
 - `pos=tab`: open internal terminal in a new tab.
 - `focus=0`: prevent tab switching, you will remain in your last actived tab when task starts.
-
+- `notify=echo`: display a notification when task finished.
