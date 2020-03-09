@@ -41,6 +41,7 @@ Or enable tab terminal only for special task in the task options:
 ```ini
 [xxx]
 ...
+output=terminal
 pos=tab
 ```
 
@@ -51,6 +52,7 @@ When `focus=0` provided in the task option, you can keep your current window/tab
 ```ini
 [xxx]
 ...
+output=terminal
 pos=tab
 focus=0
 ```
@@ -78,7 +80,8 @@ The final version for long term tasks:
 ```ini
 [task1]
 ...
-notify=echo
+output=terminal
 pos=tab
 focus=0
+notify=echo
 ```
