@@ -1,6 +1,6 @@
 When there are tasks running for hours, here are some tips for you.
 
-## Suggestion 1
+## Option No. 1
 
 Task config:
 
@@ -14,7 +14,7 @@ notify=echo
 - `silent=1`: quickfix window will not open automatically no matter g:asyncrun_open is set or not.
 - `notify=echo`: display a notification in the command line when task finished.
 
-## Suggestion 2 
+## Option No. 2 
 
 Task config:
 
