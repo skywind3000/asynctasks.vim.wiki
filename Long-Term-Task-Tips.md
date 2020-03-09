@@ -3,7 +3,7 @@ When there are tasks running for hours, here are some tips may found useful.
 ## Use Notify
 
 ```ini
-[task]
+[.test-help]
 ...
 notify=echo
 ...
