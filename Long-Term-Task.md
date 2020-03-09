@@ -24,9 +24,9 @@ silent=1
 
 If there is a silent=1 in your task, quickfix window will not open automatically no matter g:asyncrun_open is set or not.
 
-## Run Task in A New Tab
+## New Terminal Tab
 
-Running your task in a new tab terminal can prevent interfering your current window layout:
+Running your task in a new terminal tab can prevent interfering your current window layout:
 
 ![](https://skywind3000.github.io/images/p/asynctasks/demo-3.png)
 
@@ -46,12 +46,16 @@ pos=tab
 
 ## Prevent Focus Changing
 
+When `focus=0` provided in the task option, you can keep your current window/tab actived without switching to the internal terminal:
+
 ```ini
 [xxx]
 ...
 pos=tab
 focus=0
 ```
+
+After `:AsyncTask xxx`, a new terminal tab is created but not actived, you are still in your previous tab:
 
 ![](https://skywind3000.github.io/images/p/asynctasks/long-2.png)
 
