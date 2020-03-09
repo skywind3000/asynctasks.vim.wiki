@@ -59,3 +59,14 @@ After `:AsyncTask xxx`, a new terminal tab is created but not actived, you are s
 
 ![](https://skywind3000.github.io/images/p/asynctasks/long-2.png)
 
+## Conclusion
+
+The final version:
+
+```ini
+[task1]
+...
+notify=echo
+pos=tab
+focus=0
+```
