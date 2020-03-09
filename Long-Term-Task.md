@@ -27,7 +27,23 @@ focus=0
 notify=echo
 ```
 
-- `output=terminal`: use internal terminal
+- `output=terminal`: use internal terminal.
 - `pos=tab`: open internal terminal in a new tab.
 - `focus=0`: prevent tab switching, you will remain in your last actived tab when task starts.
 - `notify=echo`: display a notification when task finished.
+
+## Option No. 3
+
+Task config:
+
+```ini
+[task1]
+...
+output=terminal
+pos=hide
+notify=echo
+```
+
+- `output=terminal`: run in a terminal
+- `pos=hide`: hide the terminal completely, task will run in background.
+- `notify=echo`: notify you when task finished.
