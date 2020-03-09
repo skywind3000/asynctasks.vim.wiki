@@ -59,7 +59,19 @@ After `:AsyncTask xxx`, a new terminal tab is created but not actived, you are s
 
 ![](https://skywind3000.github.io/images/p/asynctasks/long-2.png)
 
-## Conclusion
+## Hide the Terminal Completely
+
+```ini
+[xxx]
+...
+output=terminal
+pos=hide
+notify=hide
+```
+
+The terminal will be hidden completely, you can check the notification in command line if task finished.
+
+## Recommendation
 
 The final version for long term tasks:
 
