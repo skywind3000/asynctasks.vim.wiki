@@ -44,3 +44,14 @@ Or enable tab terminal only for special task in the task options:
 pos=tab
 ```
 
+## Prevent Focus Changing
+
+```ini
+[xxx]
+...
+pos=tab
+focus=0
+```
+
+![](https://skywind3000.github.io/images/p/asynctasks/long-2.png)
+
