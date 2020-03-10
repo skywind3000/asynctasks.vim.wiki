@@ -9,7 +9,7 @@ errorformat=
 [project-build]
 command=cmake --build build
 cwd=<root>
-errorformat=%f:%m:%l
+errorformat=%f:%l:%m
 
 [project-run]
 command="build/$(VIM_PRONAME)"
