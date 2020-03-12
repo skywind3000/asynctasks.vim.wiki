@@ -1,8 +1,13 @@
-This plugin provides you an `asyncrun.py` script (in the `bin` folder) when you want to run tasks right in your shell.
+This plugin provides you an `asynctask.py` script (in the `bin` folder) when you want to run tasks right in your shell.
 
 ## Setup
 
-To use it, copy the files from `bin` to `/usr/local/bin` or `~/bin`, or simpily add `bin` folder to your `$PATH` in `bashrc`.
+To use it, make a soft link to your `~/bin` (make sure it is in your `$PATH`):
+
+```bash
+$ ln -s /path/to/asynctask ~/bin/
+```
+
 
 ## Usage
 
