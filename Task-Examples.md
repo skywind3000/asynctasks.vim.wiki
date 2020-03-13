@@ -17,6 +17,17 @@ cwd=<root>
 output=terminal
 ```
 
+another complex version:
+
+```ini
+[project-init]
+command=rm -rf build && mkdir build && cd build && cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1 .. && ln -s compile_commands.json ..
+cwd=<root>
+errorformat=
+```
+
+It will take care of `compile_commands.json`
+
 ## Grep Example
 
 Project wide grep, will ask you input a keyword to search:
