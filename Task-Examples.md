@@ -21,7 +21,7 @@ another complex version:
 
 ```ini
 [project-init]
-command=rm -rf build && mkdir build && cd build && cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1 .. && ln -s compile_commands.json ..
+command=mkdir build && cd build && cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1 .. && ln -s compile_commands.json ..
 cwd=<root>
 errorformat=
 ```
