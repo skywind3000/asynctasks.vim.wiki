@@ -17,7 +17,7 @@ Then, in any child directories of your project, just type:
 $ asynctask project-build
 ```
 
-You don't have to jump back to your project root manually, because `profile-build` has a `cwd=<root>`. 
+You don't have to jump back to your project root manually, because `project-build` has a `cwd=<root>`. 
 
 ## Command
 
