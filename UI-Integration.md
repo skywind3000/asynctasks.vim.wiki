@@ -57,8 +57,8 @@ let g:Lf_Extensions.task = {
 			\ 'highlights_def': {
 			\     'Lf_hl_funcScope': '^\S\+',
 			\     'Lf_hl_funcDirname': '^\S\+\s*\zs<.*>\ze\s*:',
-			\ 'help' : 'navigate available tasks from asynctasks.vim',
 			\ },
+			\ 'help' : 'navigate available tasks from asynctasks.vim',
 		\ }
 ```
 
