@@ -230,6 +230,7 @@ Another option `notify` can be one of:
 - `echo`: echo a status in the cmdline when task finished.
 - `bell`: ring a bell when task finished.
 - `sound:xxx.wav`: play a sound when task finished.
+- `:script`: execute a vim script when task finished.
 
 For vim built with `+sound` feature, you can define a `sound:xxx` like:
 
@@ -239,5 +240,8 @@ notify=sound:~/documents/finish.wav
 
 # play success.wav if return code is zero, otherwise play failure.wav
 notify=sound:~/documents/success.wav,~/documents/failure.wav
+
+# call a function when finished
+notify=:call MyTaskFinish()
 ```
 
