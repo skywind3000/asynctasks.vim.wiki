@@ -1,9 +1,6 @@
 ## Basic Sample
 
 ```ini
-# vim: set fenc=utf-8 ft=dosini:
-# see: https://github.com/skywind3000/asynctasks.vim/wiki/Task-Config
-
 # define a new task named "file-build"
 [file-build]
 
