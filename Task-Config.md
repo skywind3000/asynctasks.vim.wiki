@@ -35,4 +35,4 @@ save=1
 | `output` | no | `quickfix` or `terminal` |
 | `pos` | no | terminal position or the name of a runner. if not provided, `g:asynctasks_term_pos` will be used. use `tab`, `TAB`, `bottom`, `top`, `left`, `right`, and `external` for internal terminal position, or `gnome`, `iterm`, `floaterm`, and `tmux` for external runners. see [extra runner](https://github.com/skywind3000/asynctasks.vim#extra-runners)  |
 | `errorformat` | no | error matching rules in the quickfix window, only works for `output=quickfix`. the current vim option `&errorformat` will be used if not provided |
-| `save` | no | set to 1 to save modified buffers before executing |
+| `save` | no | set to 1 to save modified buffers before task start |
