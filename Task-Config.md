@@ -33,4 +33,4 @@ save=1
 | `command` | yes | shell command, or vimscript (starting with `:`) |
 | `cwd` | no | working directory, vim's working directory will be used when absent |
 | `output` | no | `quickfix` or `terminal` |
-| `pos` | no | terminal position or the name of a runner. if not provided, `g:asynctasks_term_pos` will be used. use `tab`, `TAB`, `bottom`, `top`, `left`, `right`, and `external` for internal terminal position, or `gnome`, `iterm`, `floaterm`, and `tmux` for external runners. see [extra runner](terminal position or the name of a runner)  |
+| `pos` | no | terminal position or the name of a runner. if not provided, `g:asynctasks_term_pos` will be used. use `tab`, `TAB`, `bottom`, `top`, `left`, `right`, and `external` for internal terminal position, or `gnome`, `iterm`, `floaterm`, and `tmux` for external runners. see [extra runner](https://github.com/skywind3000/asynctasks.vim#extra-runners)  |
