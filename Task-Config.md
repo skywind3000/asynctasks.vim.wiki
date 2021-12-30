@@ -30,3 +30,6 @@ save=1
 
 | Name | Required | Description |
 |-|-|-|
+| command | Yes | the command to execute, macros can be included |
+| cwd | No | working directory, vim's working directory will be used when absent |
+| output | No | |
