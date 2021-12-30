@@ -1,4 +1,6 @@
-## Basic Sample
+## Get Started
+
+A basic task sample looks like this:
 
 ```ini
 # define a new task named "file-build"
@@ -23,3 +25,5 @@ errorformat=%f:%l:%m
 # save file before execute
 save=1
 ```
+
+## Options
