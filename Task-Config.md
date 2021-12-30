@@ -30,6 +30,7 @@ save=1
 
 | Name | Required | Description |
 |-|-|-|
-| command | Yes | the command to execute, macros can be included |
-| cwd | No | working directory, vim's working directory will be used when absent |
-| output | No | |
+| `command` | yes | shell command, or vimscript (starting with `:`) |
+| `cwd` | no | working directory, vim's working directory will be used when absent |
+| `output` | no | `quickfix` or `terminal` |
+| `pos` | no | terminal position or the name of a runner. if not provided, `g:asynctasks_term_pos` will be used |
