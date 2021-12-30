@@ -29,7 +29,7 @@ save=1
 ## Options
 
 | Name | Required | Description |
-|-|-|-|
+|-|:-:|-|
 | `command` | yes | shell command, or vimscript (starting with `:`) |
 | `cwd` | no | working directory, vim's working directory will be used when absent |
 | `output` | no | `quickfix` or `terminal` |
