@@ -41,7 +41,7 @@ save=1
 | `close` | no | set to `1` to close the task terminal when task is finished |
 | `program` | no | command modifier |
 | `notify` | no | set to `true` to notify a message when task is finished, and many other usage, see [here](https://github.com/skywind3000/asynctasks.vim/wiki/Task-Examples#silence-and-notify) |
-| `strip` | no | set to `1` to trim empty lines and header+footer in the quickfix window (quickfix only) |
-| `scroll` | no | set to `0` to forbid quickfix scrolling (quickfix only) |
-| `encoding` | no | task stdin/stdout encoding (quickfix only) |
-| `once` | no | set to `1` to buffer output and flush when job is finished, useful when there are multi-line patterns in your `errorformat` |
+| `strip` | no | (quickfix only) set to `1` to trim empty lines and header+footer in the quickfix window  |
+| `scroll` | no | (quickfix only) set to `0` to forbid quickfix scrolling |
+| `encoding` | no | (quickfix only) task stdin/stdout encoding |
+| `once` | no | (quickfix only) set to `1` to buffer output and flush when job is finished, useful when there are multi-line patterns in your `errorformat` |
