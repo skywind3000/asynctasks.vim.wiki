@@ -26,7 +26,7 @@ errorformat=%f:%l:%m
 save=1
 ```
 
-## Options
+## Option List
 
 | Name | Required | Description |
 |:-:|:-:|-|
