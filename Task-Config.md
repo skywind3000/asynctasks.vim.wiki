@@ -26,7 +26,9 @@ errorformat=%f:%l:%m
 save=1
 ```
 
-## Option List
+## Specification
+
+Here is a list of all available options in the task configuration:
 
 | Name | Required | Description |
 |:-:|:-:|-|
