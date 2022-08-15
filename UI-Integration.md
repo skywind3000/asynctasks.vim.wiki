@@ -121,3 +121,44 @@ Install:
 ```VimL
 :CocInstall coc-tasks 
 ```
+
+## fzf-lua
+
+![image](https://user-images.githubusercontent.com/3035071/184610118-86f9eaca-bcb7-45b2-a556-8592340d7073.png)
+
+Initialize:
+
+```lua
+local fzf_lua = require('fzf-lua')
+vim.keymap.set('n', '\\t',
+  function()
+    local rows = vim.fn['asynctasks#source'](vim.go.columns * 48 / 100)
+    fzf_lua.fzf_exec(function(cb)
+      for _, e in ipairs(rows) do
+        local color = fzf_lua.utils.ansi_codes
+        local line = color.green(e[1]) .. ' ' .. color.cyan(e[2]) .. ': ' .. color.yellow(e[3])
+        cb(line)
+      end
+      cb()
+    end,
+      {
+        actions = {
+          ['default'] = function(selected)
+            local str = fzf_lua.utils.strsplit(selected[1], ' ')
+            local command = 'AsyncTask ' .. vim.fn.fnameescape(str[1]);
+            vim.api.nvim_exec(command, false)
+          end
+        },
+        fzf_opts = {
+          ["--no-multi"] = '',
+          ["--nth"]      = '1',
+        },
+        winopts = {
+          height = 0.6,
+          width = 0.6,
+        }
+      })
+  end,
+  { noremap = true, silent = true })
+```
+
